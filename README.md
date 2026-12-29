@@ -3,7 +3,7 @@
 ![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)
 ![MongoDB 8.0](https://img.shields.io/badge/MongoDB-8.0-167D55?style=flat-square&logo=mongodb&logoColor=white)
 ![pytest: 9 pruebas](https://img.shields.io/badge/pytest-9%20pruebas-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-Pipeline-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-SUCCESS-167D55?style=flat-square&logo=jenkins&logoColor=white)
 
 Laboratorio 6 de Tópicos BI. Una biblioteca de 28 libros y 5 editores para practicar conexión, CRUD, consultas avanzadas, índices y agregaciones con `pymongo`. Los mismos scripts funcionan en MongoDB local y en Atlas.
 
@@ -43,6 +43,7 @@ Con los datos cargados, ejecuta los demás scripts en el orden de la tabla sigui
 | 9 | [aggregation_examples.py](notebook/aggregation_examples.py) | `$group`, `$unwind`, `$lookup` | [Agregaciones](evidencias/terminal/09-agregaciones.png) | [Captura](evidencias/git/commit-09.png) |
 | 10 | [tutorial_mongodb.ipynb](notebook/tutorial_mongodb.ipynb) | Tutorial interactivo con pandas | [Notebook](evidencias/terminal/10-notebook.png) | [Captura](evidencias/git/commit-10.png) |
 | 11 | [Jenkinsfile](Jenkinsfile) y [tests](tests/test_biblioteca.py) | Pruebas e integración continua | [9 pruebas superadas](evidencias/terminal/11-pruebas.png) | [Captura](evidencias/git/commit-11.png) |
+| 12 | [README.md](README.md) | Resultados y evidencias | Este documento | [Captura](evidencias/git/commit-12.png) |
 
 ## 📊 Qué muestran los datos
 
@@ -74,6 +75,12 @@ Cada ejecución crea su propia base `biblioteca27_test_<proceso>` y la elimina a
 
 El [Jenkinsfile](Jenkinsfile) instala las dependencias, ejecuta los ocho scripts sobre `biblioteca27_ci` y publica el resultado de las pruebas. El agente necesita `python3` con `venv` y acceso a MongoDB en `mongodb://mongo:27017`, el nombre del servicio en la red de Docker.
 
+La [ejecución #2](evidencias/jenkins/02-build.jpg) terminó en **SUCCESS** en 22 segundos, con las 9 pruebas superadas sobre la [revisión `00f2763`](https://github.com/roimerbautista/TopicosBI-proyecto-mongodb/commit/00f2763). Se inició manualmente.
+
+[![Etapas del pipeline en Jenkins, todas superadas](evidencias/jenkins/03-etapas.jpg)](evidencias/jenkins/03-etapas.jpg)
+
+[Configuración del job](evidencias/jenkins/01-configuracion.jpg) · [Consola](evidencias/jenkins/04-consola.jpg) · [Resultado de las pruebas](evidencias/jenkins/05-pruebas.jpg)
+
 ## 🔧 Ajustes a la guía
 
 | En la guía | En este proyecto | Motivo |
@@ -94,7 +101,7 @@ TopicosBI-proyecto-mongodb/
 ├── notebook/          Ocho scripts y el tutorial interactivo
 ├── data/              Libros y editores de muestra
 ├── tests/             Pruebas con pytest
-├── evidencias/        Capturas de terminal, GitHub, Compass y Atlas
+├── evidencias/        Capturas de terminal, GitHub, Compass, Atlas y Jenkins
 ├── Jenkinsfile        Pipeline de integración continua
 ├── .env.example       Configuración sin credenciales
 └── requirements.txt   Dependencias
