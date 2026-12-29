@@ -1,0 +1,16 @@
+{
+  "libros": [
+    {"_id": "L001", "isbn": "DEMO-001", "titulo": "Los ríos profundos", "autor": "José María Arguedas", "anio": 1958, "categorias": ["novela", "historia"], "stock": 3, "editor_id": "E01", "editor": {"nombre": "Losada", "direccion": {"ciudad": "Buenos Aires", "pais": "Argentina"}}, "reseñas": [{"usuario": "juan", "puntos": 5}, {"usuario": "ana", "puntos": 4}]},
+    {"_id": "L002", "isbn": "DEMO-002", "titulo": "La casa verde", "autor": "Mario Vargas Llosa", "anio": 1966, "categorias": ["novela"], "stock": 2, "editor_id": "E02", "editor": {"nombre": "Seix Barral", "direccion": {"ciudad": "Barcelona", "pais": "España"}}, "reseñas": [{"usuario": "juan", "puntos": 3}, {"usuario": "luis", "puntos": 5}]},
+    {"_id": "L003", "isbn": "DEMO-003", "titulo": "La palabra del mudo", "autor": "Julio Ramón Ribeyro", "anio": 1973, "categorias": ["cuentos", "clásico"], "stock": 4, "editor_id": "E03", "editor": {"nombre": "Milla Batres", "direccion": {"ciudad": "Lima", "pais": "Perú"}}, "reseñas": [{"usuario": "ana", "puntos": 5}]},
+    {"_id": "L004", "isbn": "DEMO-004", "titulo": "El mundo es ancho y ajeno", "autor": "Ciro Alegría", "anio": 1941, "categorias": ["novela", "historia", "clásico"], "stock": 1, "editor_id": "E04", "editor": {"nombre": "Ercilla", "direccion": {"ciudad": "Santiago", "pais": "Chile"}}, "reseñas": [{"usuario": "juan", "puntos": 4}, {"usuario": "rosa", "puntos": 5}]},
+    {"_id": "L005", "isbn": "DEMO-005", "titulo": "Paco Yunque", "autor": "César Vallejo", "anio": 1951, "categorias": ["cuentos", "infantil"], "stock": 6, "editor_id": "E05", "editor": {"nombre": "Santillana", "direccion": {"ciudad": "Madrid", "pais": "España"}}, "reseñas": [{"usuario": "rosa", "puntos": 4}]}
+  ],
+  "editores": [
+    {"_id": "E01", "nombre": "Losada", "ciudad": "Buenos Aires", "pais": "Argentina"},
+    {"_id": "E02", "nombre": "Seix Barral", "ciudad": "Barcelona", "pais": "España"},
+    {"_id": "E03", "nombre": "Milla Batres", "ciudad": "Lima", "pais": "Perú"},
+    {"_id": "E04", "nombre": "Ercilla", "ciudad": "Santiago", "pais": "Chile"},
+    {"_id": "E05", "nombre": "Santillana", "ciudad": "Madrid", "pais": "España"}
+  ]
+}
